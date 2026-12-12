@@ -266,6 +266,12 @@ This issue was privately disclosed to Apple as Security Research
 submission #OE1107928141015. The submission was allowed to close before
 the publication of this research tool.
 
+## LLM usage
+
+<!--AI_USAGE_DISCLOSED-->
+Anthropic's Claude Code using the models Claude Sonnet 5, Claude Opus 5, and
+Claude Opus 5.5 was used to accelerate the iteration of this project.
+
 ## License
 
 All original work in this repository is licensed under
